@@ -60,9 +60,9 @@ async def analytics(
     top_user = max(totals, key=totals.get) if totals else ""
 
     return {
-        "email": "YOUR_EMAIL",
+        "email": "24f1002465@ds.study.iitm.ac.in",
         "total_events": total_events,
         "unique_users": unique_users,
-        "revenue": revenue,
+        "revenue": round(revenue, 2),
         "top_user": top_user,
     }
